@@ -1,0 +1,10 @@
+# Never commit secrets
+.env
+.env.*
+.dev.vars
+
+# Platform build output
+.vercel/
+.wrangler/
+node_modules/
+.DS_Store
